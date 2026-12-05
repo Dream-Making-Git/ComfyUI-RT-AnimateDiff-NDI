@@ -1,0 +1,9 @@
+diffusers>=0.32
+transformers
+accelerate
+peft
+huggingface_hub
+safetensors
+opencv-python
+numpy
+cyndilib
