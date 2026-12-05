@@ -1,5 +1,21 @@
 # ComfyUI-RT-AnimateDiff-NDI
 
+
+
+https://github.com/user-attachments/assets/0a78f65f-a24b-4b40-9470-bb8df8d23b72
+
+
+
+https://github.com/user-attachments/assets/34c12366-f1f3-464c-80fb-54396d2db6bd
+
+
+
+https://github.com/user-attachments/assets/664bdef4-ecc0-49ae-90cb-2dd7036c96f9
+
+
+
+
+
 One ComfyUI node: **OBS Virtual Camera (or any webcam) → SD 1.5 + AnimateDiff (Lightning / LCM / Hyper-SD recipes, optional ControlNet) → NDI**, running continuously in the background so Resolume Arena can pick it up as an NDI source.
 
 > **Status: tested on my 3090**
