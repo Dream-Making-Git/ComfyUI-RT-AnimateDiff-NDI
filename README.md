@@ -2,8 +2,7 @@
 
 One ComfyUI node: **OBS Virtual Camera (or any webcam) → SD 1.5 + AnimateDiff (Lightning / LCM / Hyper-SD recipes, optional ControlNet) → NDI**, running continuously in the background so Resolume Arena can pick it up as an NDI source.
 
-> **Status: not yet verified on a GPU.** The threading, windowing, scheduling math, playout and NDI-output logic is covered by `tests/test_logic.py` (fake camera / backend / NDI sender; all passing). The diffusers/GPU code in `rt_backend.py` follows the diffusers AnimateDiff + ControlNet API but has never run on real hardware by its author. If something fails, the node's `status` output names the **stage and source line** of the failure, and `tools/selftest.py` reproduces it without OBS (see Troubleshooting).
-
+> **Status: tested on my 3090**
 ## How it works
 
 ComfyUI's graph executor re-runs a prompt per queue item and keeps no temporal state, so it is a poor fit for 30 fps video. The first run starts a background engine:
